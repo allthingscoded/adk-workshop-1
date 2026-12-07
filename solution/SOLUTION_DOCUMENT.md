@@ -67,7 +67,7 @@ ADK 2.0 evolves agent development from unpredictable, prompt-only delegation to 
 ### 3.2 The 3 Specialized Agents
 
 1. **Shopfloor Router (`shopfloor_router`)**
-   - **Role:** Fast triage classifier (`gemini-2.5-flash`) that inspects the operator's question, extracts context (such as machine ID or line number), and emits a routing key: `telemetry`, `sop`, or `combined`.
+   - **Role:** Fast triage classifier (`gemini-3.8-flash` via Vertex AI `global` endpoint) that inspects the operator's question, extracts context (such as machine ID or line number), and emits a routing key: `telemetry`, `sop`, or `combined`.
    - **Why isolate it?** Keeps routing fast, predictable, and easy to evaluate independently.
 
 2. **Telemetry Analyst Agent (`telemetry_bq_agent`)**

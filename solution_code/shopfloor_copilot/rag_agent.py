@@ -27,7 +27,7 @@ def build_sop_rag_tool() -> VertexAiRagRetrieval:
 
 
 def create_sop_rag_agent() -> Agent:
-    model_name = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+    model_name = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
 
     return Agent(
         name="sop_rag_agent",

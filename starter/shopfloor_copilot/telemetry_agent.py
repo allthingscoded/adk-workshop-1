@@ -31,7 +31,7 @@ def build_bigquery_mcp_toolset() -> McpToolset:
 def create_telemetry_agent() -> Agent:
     project_id = os.environ.get("GOOGLE_CLOUD_PROJECT", "<PROJECT_ID>")
     dataset = os.environ.get("BQ_DATASET", "aimfg_shopfloor")
-    model_name = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+    model_name = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
 
     return Agent(
         name="telemetry_bq_agent",

@@ -91,7 +91,8 @@ Run these commands in your terminal, replacing `YOUR_PROJECT_ID` with the Projec
 
 ```bash
 export GOOGLE_CLOUD_PROJECT="YOUR_PROJECT_ID"
-export GOOGLE_CLOUD_LOCATION="us-central1"
+export GOOGLE_CLOUD_LOCATION="global"
+export VERTEX_REGION="us-central1"
 
 # 1. Log in to the gcloud CLI
 gcloud auth login

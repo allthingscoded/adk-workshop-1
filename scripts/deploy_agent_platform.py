@@ -23,7 +23,8 @@ from shopfloor_copilot.agent import root_agent  # noqa: E402
 
 def main() -> None:
     project_id = os.environ["GOOGLE_CLOUD_PROJECT"]
-    location = os.environ.get("GOOGLE_CLOUD_LOCATION", "us-central1")
+    raw_loc = os.environ.get("VERTEX_REGION") or os.environ.get("GOOGLE_CLOUD_LOCATION", "us-central1")
+    location = "us-central1" if raw_loc == "global" else raw_loc
     staging_bucket = os.environ.get("STAGING_BUCKET", f"gs://{project_id}-aimfg-workshop")
 
     print(f"Deploying Shopfloor Copilot ({SOURCE_MODE}) to Agent Platform Runtime...")
@@ -61,11 +62,12 @@ def main() -> None:
         extra_packages=["shopfloor_copilot"],
         env_vars={
             "GOOGLE_GENAI_USE_VERTEXAI": "TRUE",
+            "GOOGLE_CLOUD_LOCATION": "global",
             "GOOGLE_API_ENABLE_RUNTIME_BOUND_TOKEN": "false",
             "BQ_PROJECT_ID": project_id,
             "BQ_DATASET": os.environ.get("BQ_DATASET", "aimfg_shopfloor"),
             "RAG_CORPUS_RESOURCE_NAME": os.environ.get("RAG_CORPUS_RESOURCE_NAME", ""),
-            "GEMINI_MODEL": os.environ.get("GEMINI_MODEL", "gemini-2.5-flash"),
+            "GEMINI_MODEL": os.environ.get("GEMINI_MODEL", "gemini-3.8-flash"),
         },
         # Enables cryptographically verifiable Agent Identity (Module 4)
         identity_type="AGENT_IDENTITY",

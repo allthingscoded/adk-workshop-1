@@ -13,8 +13,8 @@ from google.genai import types
 from .rag_agent import create_sop_rag_agent
 from .telemetry_agent import create_telemetry_agent
 
-load_dotenv()
-MODEL_NAME = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+load_dotenv(override=True)
+MODEL_NAME = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
 
 
 class TriageDecision(BaseModel):

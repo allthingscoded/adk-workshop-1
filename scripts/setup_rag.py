@@ -55,7 +55,8 @@ def upsert_env_var(key: str, value: str) -> None:
 
 def main() -> None:
     project_id = os.environ.get("GOOGLE_CLOUD_PROJECT")
-    location = os.environ.get("GOOGLE_CLOUD_LOCATION", "us-central1")
+    raw_loc = os.environ.get("VERTEX_REGION") or os.environ.get("GOOGLE_CLOUD_LOCATION", "us-central1")
+    location = "us-central1" if raw_loc == "global" else raw_loc
     if not project_id or project_id == "your-gcp-project-id":
         raise SystemExit("Please set GOOGLE_CLOUD_PROJECT in .env before running setup_rag.py")
 
