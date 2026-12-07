@@ -2,7 +2,7 @@
 
 **Level:** Beginner-Friendly (No prior Google Cloud, BigQuery, ADK, or `agents-cli` experience required!)  
 **Duration:** ~90–120 minutes  
-**Industry Scenario:** Precision Manufacturing — *Predictive Shopfloor & Quality Assurance* (inspired by Singapore's [AIMfg](https://www.aimfg.sg/))
+**Industry Scenario:** Precision Manufacturing — *Predictive Shopfloor & Quality Assurance*
 
 ---
 
