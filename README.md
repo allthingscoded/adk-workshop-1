@@ -2,7 +2,7 @@
 
 > **Build, Evaluate, Deploy, and Govern a 3-Agent Manufacturing Assistant with ADK 2.0, `agents-cli`, Managed BigQuery MCP, Vertex AI RAG, Agent Identity, Agent Gateway, and Model Armor.**
 
-This hands-on workshop guides developers, solution architects, and manufacturing IT/OT teams through building **Shopfloor Copilot**—a practical multi-agent application inspired by Singapore's **AI Manufacturing Centre of Excellence ([AIMfg](https://www.aimfg.sg/))** focus on *Predictive Shopfloor* and *Quality Assurance*.
+This hands-on workshop guides developers, solution architects, and manufacturing IT/OT teams through building **Shopfloor Copilot**—a practical multi-agent application focus on *Predictive Shopfloor* and *Quality Assurance*.
 
 ---
 
