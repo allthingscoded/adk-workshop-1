@@ -1,0 +1,11 @@
+event_timestamp,plant_zone,line_id,machine_id,machine_type,vibration_mm_s,spindle_temp_c,rpm,batch_units,defect_units,alert_status
+2026-12-01T08:15:00Z,Jurong-West-Plant-A,LINE-1,CNC-01,5-Axis CNC Mill,2.1,52.4,12000,250,2,NORMAL
+2026-12-01T14:30:00Z,Jurong-West-Plant-A,LINE-2,CNC-02,5-Axis CNC Mill,4.9,66.8,12500,240,5,WARNING
+2026-12-02T09:10:00Z,Jurong-West-Plant-A,LINE-2,CNC-02,5-Axis CNC Mill,6.2,71.5,12500,220,8,WARNING
+2026-12-02T16:45:00Z,Jurong-West-Plant-A,LINE-3,ROBOT-A1,6-Axis Assembly Arm,1.4,41.0,0,400,1,NORMAL
+2026-12-03T10:20:00Z,Jurong-West-Plant-A,LINE-2,CNC-02,5-Axis CNC Mill,7.8,78.2,12500,200,11,CRITICAL
+2026-12-03T15:05:00Z,Jurong-West-Plant-A,LINE-4,PRESS-04,Hydraulic Stamping Press,5.4,63.1,1800,500,16,WARNING
+2026-12-04T07:50:00Z,Jurong-West-Plant-A,LINE-1,CNC-01,5-Axis CNC Mill,2.3,53.1,12000,260,3,NORMAL
+2026-12-04T11:40:00Z,Jurong-West-Plant-A,LINE-2,CNC-02,5-Axis CNC Mill,8.4,82.6,12500,180,12,CRITICAL
+2026-12-04T18:15:00Z,Jurong-West-Plant-A,LINE-4,PRESS-04,Hydraulic Stamping Press,7.3,74.9,1800,480,29,CRITICAL
+2026-12-05T06:30:00Z,Jurong-West-Plant-A,LINE-3,ROBOT-A1,6-Axis Assembly Arm,1.6,42.3,0,410,2,NORMAL

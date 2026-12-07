@@ -1,0 +1,6 @@
+work_order_id,logged_date,machine_id,line_id,technician_role,issue_summary,root_cause,action_taken,downtime_minutes,status
+WO-2026-101,2026-11-18,CNC-01,LINE-1,Senior Technician,Scheduled 500-hour preventive calibration,Routine wear,Lubricated spindle and verified runout within 0.005mm,45,CLOSED
+WO-2026-102,2026-11-25,CNC-02,LINE-2,Maintenance Engineer,Elevated harmonic vibration at 12500 RPM,Minor tool-holder imbalance,Rebalanced HSK-A63 tool holder; monitored bearings,60,CLOSED
+WO-2026-103,2026-12-03,CNC-02,LINE-2,Maintenance Engineer,CRITICAL vibration spike (7.8 mm/s) and high spindle temp,Suspected front ceramic spindle bearing wear,Reduced feed rate to 70% temporarily; bearing replacement kit ordered,95,OPEN
+WO-2026-104,2026-12-04,PRESS-04,LINE-4,Quality Technician,Batch defect rate reached 6.0% (29/480 units) with edge burrs,Hydraulic pressure drift and die misalignment,Placed Line-4 on QA Hold per SOP-003; awaiting die re-shimming,120,OPEN
+WO-2026-105,2026-12-04,CNC-02,LINE-2,Shift Supervisor,Repeated CRITICAL vibration alert (8.4 mm/s) on Shift 2,Worsening front spindle bearing wear,Machine paused pending LOTO and full spindle bearing inspection,140,OPEN

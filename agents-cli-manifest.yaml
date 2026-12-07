@@ -1,0 +1,12 @@
+acli_version: "1.17.0"
+name: aimfg-shopfloor-copilot
+agent_directory: starter/shopfloor_copilot
+region: us-central1
+base_template: adk_python
+framework: google-adk
+language: python
+create_params:
+  app_name: shopfloor_copilot
+  deployment_target: agent_runtime
+  agent_runtime:
+    identity_default: agent_identity

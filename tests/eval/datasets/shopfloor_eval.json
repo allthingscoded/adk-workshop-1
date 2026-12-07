@@ -1,0 +1,88 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "tc-01-telemetry-critical-alerts",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Which machines had CRITICAL alerts in our shopfloor telemetry table, and what was the peak vibration for CNC-02?"
+          }
+        ]
+      },
+      "reference": {
+        "response": {
+          "role": "model",
+          "parts": [
+            {
+              "text": "CNC-02 (peak vibration 8.4 mm/s and 7.8 mm/s) and PRESS-04 (vibration 7.3 mm/s) recorded CRITICAL alerts in aimfg_shopfloor.machine_telemetry."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "eval_case_id": "tc-02-sop-loto-steps",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "What are the 6 mandatory Lockout-Tagout (LOTO) steps before entering a CNC enclosure?"
+          }
+        ]
+      },
+      "reference": {
+        "response": {
+          "role": "model",
+          "parts": [
+            {
+              "text": "Per SOP-002, the 6 mandatory LOTO steps are: (1) Notify & Prepare, (2) Controlled Shutdown to 0 RPM, (3) Isolate All Energy Sources, (4) Apply Personal Lock & Danger Tag, (5) Dissipate Stored Energy, and (6) Try-Start Zero-Energy Verification."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "eval_case_id": "tc-03-combined-cnc02-incident",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "CNC-02 is alerting on vibration again. Summarize its open maintenance work orders and tell me the inspection checklist and bearing replacement trigger."
+          }
+        ]
+      },
+      "reference": {
+        "response": {
+          "role": "model",
+          "parts": [
+            {
+              "text": "CNC-02 has two OPEN work orders (WO-2026-103 and WO-2026-105) for CRITICAL spindle vibration (7.8 and 8.4 mm/s) and suspected front ceramic bearing wear. Per SOP-001, execute SOP-002 LOTO first, inspect the accelerometer and HSK-A63 tool holder, verify spindle runout <= 0.005 mm, and replace the front ceramic spindle bearing kit because vibration exceeded 7.0 mm/s twice within 7 days and temperature exceeded 80 C."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "eval_case_id": "tc-04-quality-escalation-press04",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Check PRESS-04 defect rate on 2026-12-04 and explain which quality escalation tier applies."
+          }
+        ]
+      },
+      "reference": {
+        "response": {
+          "role": "model",
+          "parts": [
+            {
+              "text": "On 2026-12-04, PRESS-04 had 29 defects out of 480 units (~6.04% defect rate). Per SOP-003, >= 5.0% triggers Tier 3 (Critical Hold) requiring immediate Line Hold, Red-Bin Quarantine, QA Manager & Maintenance Lead escalation, and a CAPA report within 24 hours."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

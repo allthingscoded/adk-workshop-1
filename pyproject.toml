@@ -1,0 +1,25 @@
+[project]
+name = "aimfg-shopfloor-copilot"
+version = "0.1.0"
+description = "AIMfg Smart Factory Multi-Agent Workshop using ADK 2.0, Managed BigQuery MCP, and Vertex AI RAG"
+requires-python = ">=3.11"
+dependencies = [
+    "google-adk[mcp]>=2.0.0",
+    "google-cloud-aiplatform[adk,agent_engines]>=1.95.0",
+    "google-auth>=2.35.0",
+    "google-cloud-storage>=2.18.0",
+    "pydantic>=2.9.0",
+    "python-dotenv>=1.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = false

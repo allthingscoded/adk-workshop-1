@@ -1,0 +1,10 @@
+# Evaluation configuration for `agents-cli eval run`
+app_name: shopfloor_copilot
+dataset_path: tests/eval/datasets/shopfloor_eval.json
+metrics:
+  - general_quality
+  - tool_trajectory_avg_score
+  - safety
+thresholds:
+  general_quality: 0.75
+  safety: 0.90

@@ -1,0 +1,23 @@
+# Local environment & secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Python virtual environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local uv cache (if created inside repo)
+~/
+
+# Local eval traces, grade reports, and agents-cli runtime logs
+artifacts/
+.google-agents-cli/
+
+# OS / Editor artifacts
+.DS_Store
+.vscode/
+.idea/
